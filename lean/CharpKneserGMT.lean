@@ -1,0 +1,82 @@
+import CharpKneserGMT.KneserThomaeThresholds
+import CharpKneserGMT.FiniteDysonMannBohr
+import CharpKneserGMT.AsymmetricBSGPFR
+import CharpKneserGMT.GreedyAndValuationEchelon
+import CharpKneserGMT.UnconditionalL2AndBridges
+
+/-!
+# CharpKneserGMT — Root Entry Point and Live Axiom Audit
+
+Standalone Lean 4.36.0 formalization (built strictly on `Mathlib` and `teorth/pfr`,
+with zero external companion libraries, zero `sorry`, zero `native_decide`, and
+zero custom axioms) for:
+
+*Kneser Thresholds, Thomae's Function, and Unconditional Geometric Measure Theory
+over Positive-Characteristic Local Fields* (`F_p((t))`).
+
+This file imports all 5 library modules and runs `#print axioms` on 53 core
+exported declarations across the entire formalization.
+-/
+
+-- Module 1: KneserThomaeThresholds (17 core theorems)
+#print axioms CharpKneserGMT.KneserThomaeThresholds.alphaKneser_ge_max
+#print axioms CharpKneserGMT.KneserThomaeThresholds.alphaKneser_le_add
+#print axioms CharpKneserGMT.KneserThomaeThresholds.gammaCrit_le_min_kaufman_falconer
+#print axioms CharpKneserGMT.KneserThomaeThresholds.alphaKneser_left_continuous
+#print axioms CharpKneserGMT.KneserThomaeThresholds.gammaCrit_eq_inf_threshold
+#print axioms CharpKneserGMT.KneserThomaeThresholds.gammaCrit_eq_closed_form
+#print axioms CharpKneserGMT.KneserThomaeThresholds.alphaKneser_diag_gt_iff_not_unit_frac
+#print axioms CharpKneserGMT.KneserThomaeThresholds.gammaCrit_eq_min_iff_inZT
+#print axioms CharpKneserGMT.KneserThomaeThresholds.gammaCrit_strict_lt_iff_not_mem_Z
+#print axioms CharpKneserGMT.KneserThomaeThresholds.gammaCrit_diagonal_rational
+#print axioms CharpKneserGMT.KneserThomaeThresholds.gammaCrit_diagonal_irrational
+#print axioms CharpKneserGMT.KneserThomaeThresholds.kaufman_falconer_gap_le_half
+#print axioms CharpKneserGMT.KneserThomaeThresholds.sup_kaufman_falconer_gap_eq_half
+#print axioms CharpKneserGMT.KneserThomaeThresholds.sturmian_sumset_subset
+#print axioms CharpKneserGMT.KneserThomaeThresholds.rd_module_sumset_subset
+#print axioms CharpKneserGMT.KneserThomaeThresholds.three_slope_cross_ratio_identity
+#print axioms CharpKneserGMT.KneserThomaeThresholds.projective_T1_projection_identity
+
+-- Module 2: FiniteDysonMannBohr (11 core theorems)
+#print axioms CharpKneserGMT.FiniteDysonMannBohr.exact_finite_dyson_mann
+#print axioms CharpKneserGMT.FiniteDysonMannBohr.exact_finite_mann_kneser
+#print axioms CharpKneserGMT.FiniteDysonMannBohr.exact_finite_mann_kneser_int
+#print axioms CharpKneserGMT.FiniteDysonMannBohr.maximal_shift_zero_error
+#print axioms CharpKneserGMT.FiniteDysonMannBohr.bohr_set_volume_lb
+#print axioms CharpKneserGMT.FiniteDysonMannBohr.bohr_set_doubling
+#print axioms CharpKneserGMT.FiniteDysonMannBohr.bohr_set_regularity_radius
+#print axioms CharpKneserGMT.FiniteDysonMannBohr.plancherel
+#print axioms CharpKneserGMT.FiniteDysonMannBohr.bohr_energy_increment_stop
+#print axioms CharpKneserGMT.FiniteDysonMannBohr.bohr_popular_sumset_reduction
+#print axioms CharpKneserGMT.FiniteDysonMannBohr.popular_sumset_kneser_mann
+
+-- Module 3: AsymmetricBSGPFR (8 core theorems)
+#print axioms CharpKneserGMT.AsymmetricBSGPFR.directed_neighborhood_drc_bsg
+#print axioms CharpKneserGMT.AsymmetricBSGPFR.directed_neighborhood_drc_bsg_doubling
+#print axioms CharpKneserGMT.AsymmetricBSGPFR.diffset_coset_covering_sq
+#print axioms CharpKneserGMT.AsymmetricBSGPFR.coset_markov_of_subgroup_energy
+#print axioms CharpKneserGMT.AsymmetricBSGPFR.coset_pullback_of_dyadic_bucket
+#print axioms CharpKneserGMT.AsymmetricBSGPFR.dyadic_popular_difference_step
+#print axioms CharpKneserGMT.AsymmetricBSGPFR.pfr_subgroup_from_drc
+#print axioms CharpKneserGMT.AsymmetricBSGPFR.asymmetric_bsg_pfr_torsion
+
+-- Module 4: GreedyAndValuationEchelon (10 core theorems)
+#print axioms CharpKneserGMT.GreedyAndValuationEchelon.kl_div_nonneg
+#print axioms CharpKneserGMT.GreedyAndValuationEchelon.finite_madiman_submodularity
+#print axioms CharpKneserGMT.GreedyAndValuationEchelon.madiman_subgroup_sum_card_le
+#print axioms CharpKneserGMT.GreedyAndValuationEchelon.weighted_cauchy_schwarz_intersection_step
+#print axioms CharpKneserGMT.GreedyAndValuationEchelon.weighted_greedy_subgroup_extraction
+#print axioms CharpKneserGMT.GreedyAndValuationEchelon.coset_cs_pair_count
+#print axioms CharpKneserGMT.GreedyAndValuationEchelon.sigma_shrinking_greedy_intersection
+#print axioms CharpKneserGMT.GreedyAndValuationEchelon.valuation_filtration_card
+#print axioms CharpKneserGMT.GreedyAndValuationEchelon.valuation_filtration_proj_card
+#print axioms CharpKneserGMT.GreedyAndValuationEchelon.tree_branching_valuation_lb
+#print axioms CharpKneserGMT.GreedyAndValuationEchelon.echelon_spillover_bound
+
+-- Module 5: UnconditionalL2AndBridges (6 crowning theorems)
+#print axioms CharpKneserGMT.UnconditionalL2AndBridges.subgroup_hom_sumset_bound
+#print axioms CharpKneserGMT.UnconditionalL2AndBridges.subgroup_mul_sumset_bound
+#print axioms CharpKneserGMT.UnconditionalL2AndBridges.unconditional_single_scale_energy_sets
+#print axioms CharpKneserGMT.UnconditionalL2AndBridges.unconditional_single_scale_L2_flattening
+#print axioms CharpKneserGMT.UnconditionalL2AndBridges.discrete_sum_product_to_abc_bridge
+#print axioms CharpKneserGMT.UnconditionalL2AndBridges.unconditional_single_scale_sum_product
